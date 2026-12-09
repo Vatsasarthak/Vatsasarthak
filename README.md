@@ -62,7 +62,6 @@
 
 ## 🎮 Fun Projects
 
-These animated game previews are from the original creators' public repositories and are included as game inspiration—not as projects authored by me. Click any preview to visit its source.
 
 <div width="100%" align="left">
  <a href="https://github.com/IndieCoderMM/penguin-dash" target="_blank" rel="noreferrer"><img src="https://github.com/IndieCoderMM/penguin-dash/blob/main/penguin-dash-demo.gif?raw=true" alt="Penguin Dash platformer game demo" width="250" height="150"/></a>
