@@ -9,7 +9,7 @@
 <a href="https://github.com/Vatsasarthak?tab=followers"><img alt="Followers" title="Follow me on GitHub" src="https://custom-icon-badges.demolab.com/github/followers/Vatsasarthak?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
 </p>
 
-- 😎 Computer Science and Engineering student who enjoys building software
+- 😎 Information Science and Engineering student who enjoys building software
 - 🎓 Focused on software development and practical engineering
 - 🔨 I build: backend services, web apps, and developer tools
 - ☕ Working with Java, Spring Boot, PostgreSQL, Redis, and Docker
