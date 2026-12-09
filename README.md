@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Sarthak Vatsa
 
-<a href="https://github.com/Vatsasarthak"><img alt="Banner" title="GitHub Profile" src="./banners/neon-banner.png"/></a>
+<a href="https://github.com/Vatsasarthak"><img alt="Banner" title="GitHub Profile" src="./banners/neon-banners.png"/></a>
 
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=Vatsasarthak&color=dc143c&style=for-the-badge&label=Views" alt="Profile views" />
