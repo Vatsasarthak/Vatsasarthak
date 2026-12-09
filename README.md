@@ -41,14 +41,12 @@
 <a href="https://github.com/devxb/gitanimals">
 
 <!-- GitAnimals Farm -->
-<h2 align="center">🐾 My GitAnimals Farm 🐾</h2>
-
 <p align="center">
   <a href="https://github.com/git-goods/gitanimals">
     <img
       src="https://render.gitanimals.org/farms/Vatsasarthak"
       alt="GitAnimals Farm"
-      width="75%"
+      width="65%"
     />
   </a>
 </p>
