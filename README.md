@@ -28,7 +28,7 @@
 - [**PaySentinel**](https://github.com/Vatsasarthak/PaySentinel) — Payment processing and ledger reconciliation using Java 21, Spring Boot, PostgreSQL, Redis, Flyway, and Docker.
 - [**Notifyr**](https://github.com/Vatsasarthak/Notifyr) — Notification platform exploring transactional outbox, idempotency, retry/recovery, and dead-letter queues.
 - [**GitSync**](https://github.com/Vatsasarthak/GitSync) — Multi-platform coding solution synchronization project.
-- [**DevPilot**](https://github.com/pujadebnath22/DevPilot) — Developer productivity project. Update the repository link if your DevPilot project is hosted elsewhere.
+
 
 ---
 
